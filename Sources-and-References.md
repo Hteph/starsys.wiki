@@ -1,0 +1,5 @@
+The workflow and the base for many equations comes from the masterwork "World Generation", by Tyge Sjostrand. I haven't found a "official" source for this document so I let you use Google to find it. There are several copies of this document floating around in cyberspace. I'm not entirety sure about all the choices and design decisions made in this document. But it is by far the best and most accessible I have found. Sadly it is not complete, but up to that point it is self contained.
+
+My next source of inspiration and understanding is GURPS Traveller "[First In](http://www.sjgames.com/gurps/traveller/firstin/)". I use this as a sounding board for everything I'm sceptic of in above source or is missing.
+
+The Third most important source is Mega-Traveller's World Builder's Handbook. This was the foundation of my world building . It is sadly OOP so the only way to get it is by a download a foul-copy.

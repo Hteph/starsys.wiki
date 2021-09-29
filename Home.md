@@ -24,3 +24,4 @@ None at the moment, but that will probably change before I finish this sentence
 * Add accordion to moons as they are a chore to scroll through
 * Add some example asteroids (similar to moons)
 * Create multiple stars system
+* Better handling of response to different screen sizes

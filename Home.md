@@ -7,7 +7,7 @@ The goal is to produce an app (or web page) that produces a complete (fictional)
 
 So it is mainly created for my own amusement and as a learning opportunity, so warning for strange behaviour, sometimes incomplete implementations and frequent changes.
 
-I infrequently upload new versions to here: [AWS based page](http://starsys-env.eba-4fnhuqtq.us-east-2.elasticbeanstalk.com/system)
+I infrequently upload new versions to here: [AWS based page](http://star.schedim.com/system)
 
 ## Development log
 Here is the notes about the different versions (in brief)

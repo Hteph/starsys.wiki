@@ -17,7 +17,7 @@ The celestial stuff is mostly finished on the single star system level
 Create Biosphere, this part will see a lot of changes, but it is a huge undertaking so it will take a while …
 
 ### Known bugs
-None at the moment, but that will probably change before I finish this sentence
+* Random name generator has (again) switched to default naming instead of Roman sounding names
 
 ### Todo (2021-09-29) (in no particular order)
 * Change the tabs to a better version so it looks a bit snazzier

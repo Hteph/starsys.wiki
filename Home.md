@@ -1,7 +1,7 @@
 # Welcome to the starsys wiki!
 
 Here there will be information about the Star system creator that I develop on my (limited) free time.
-The goal is to produce an app (or web page) that produces a complete (fictional) star systems with as much info as possible to be used as a source of inspiration for rpg players or authors. 
+The goal is to produce a web page that produces a complete (fictional) star's celestial system with added info about as possible 8inhabitants, politics, factions, various social metrics) to be used as a source of inspiration for rpg players or authors. 
 
 **But** it is mainly a tool for me to test things while I learning new stuff, so the codebase is fluid and nothing to neither learn from or expect any coherence in.
 

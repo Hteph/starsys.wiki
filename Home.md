@@ -26,3 +26,4 @@ Create Biosphere, this part will see a lot of changes, but it is a huge undertak
 * Create multiple stars system
 * Better handling of response to different screen sizes
 * Creating a simple start web page with a form-sumbit thing and a change of the API to handle that, for future more advanced inputs.
+* Surface temp table for tidelocked planets

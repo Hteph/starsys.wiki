@@ -21,11 +21,11 @@ Create Biosphere, this part will see a lot of changes, but it is a huge undertak
 * Magnetic fields for Jovians do not add their magnetic field to their moons
 * Sometimes tidelocked planets gets strange rotation periods and the temperature details 
 
-### Todo (2021-09-29) (in no particular order)
-* Change the tabs to a better version so it looks a bit snazzier
-* Add accordion to moons as they are a chore to scroll through
+### Todo (2021-10-21) (in no particular order)
+* Change the tabs to a better version so it looks a bit snazzier - in local test
+* Add accordion to moons as they are a chore to scroll through - in local test
 * Add some example asteroids (similar to moons)
 * Create multiple stars system
 * Better handling of response to different screen sizes
-* Creating a simple start web page with a form-sumbit thing and a change of the API to handle that, for future more advanced inputs.
+* Creating a simple start web page with a form-sumbit thing and a change of the API to handle that, for future more advanced inputs. - in local test
 * Surface temp table for tidelocked planets

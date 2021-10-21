@@ -18,7 +18,8 @@ Create Biosphere, this part will see a lot of changes, but it is a huge undertak
 
 ### Known bugs
 * Random name generator has (again) switched to default naming instead of Roman sounding names <- Comes and goes
-*Magnetic fields for Jovians do not add their magnetic field to their moons
+* Magnetic fields for Jovians do not add their magnetic field to their moons
+* Sometimes tidelocked planets gets strange rotation periods and the temperature details 
 
 ### Todo (2021-09-29) (in no particular order)
 * Change the tabs to a better version so it looks a bit snazzier

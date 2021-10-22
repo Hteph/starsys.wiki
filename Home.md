@@ -22,8 +22,7 @@ Create Biosphere, this part will see a lot of changes, but it is a huge undertak
 * Sometimes tidelocked planets gets strange rotation periods and the temperature details 
 
 ### Todo (2021-10-21) (in no particular order)
-* Change the tabs to a better version so it looks a bit snazzier - in local test
-* Add accordion to moons as they are a chore to scroll through - in local test
+* Change the tabs to a better version so it looks a bit snazzier - on server for evaluation together with a new theme
 * Add some example asteroids (similar to moons)
 * Create multiple stars system
 * Better handling of response to different screen sizes

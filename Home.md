@@ -10,7 +10,10 @@ So it is mainly created for my own amusement and as a learning opportunity, so w
 I infrequently upload new versions to here: [AWS based page](http://star.schedim.com/system)
 
 ## Development log
-Here is the notes about the different versions (in brief)
+Here is the notes about what's happening (warning: can be outdated). 
+
+Right now I tries to decide upon a design of the layout, and I'm a 
+complete klutz at such things so be prepared for weird looks for a while. I leaning towards LCAR right now, but not sure if it is right.
 
 ### Current Development goal
 The celestial stuff is mostly finished on the single star system level
@@ -26,5 +29,4 @@ Create Biosphere, this part will see a lot of changes, but it is a huge undertak
 * Add some example asteroids (similar to moons)
 * Create multiple stars system
 * Better handling of response to different screen sizes
-* Creating a simple start web page with a form-sumbit thing and a change of the API to handle that, for future more advanced inputs. - in local test
 * Surface temp table for tidelocked planets

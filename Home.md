@@ -7,7 +7,7 @@ The goal is to produce a web page that produces a complete (fictional) star's ce
 
 So it is mainly created for my own amusement and as a learning opportunity, so warning for strange behaviour, sometimes incomplete implementations and frequent changes.
 
-I infrequently upload new versions to here: [AWS based page](http://star.schedim.com/system)
+I infrequently upload new versions to here: [AWS based page](http://star.schedim.com/)
 
 ## Development log
 Here is the notes about what's happening (warning: can be outdated). 

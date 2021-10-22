@@ -20,11 +20,12 @@ The celestial stuff is mostly finished on the single star system level
 Create Biosphere, this part will see a lot of changes, but it is a huge undertaking so it will take a while …
 
 ### Known bugs
-* Random name generator has (again) switched to default naming instead of Roman sounding names <- Comes and goes
+* Random name generator has (again) switched to default naming instead of Roman sounding names <- Comes and goes - only happens on server ... I have to rewrite that section anyway when I upgrade to Java 17
 * Magnetic fields for Jovians do not add their magnetic field to their moons
 * Sometimes tidelocked planets gets strange rotation periods and the temperature details 
 
 ### Todo (2021-10-21) (in no particular order)
+* Upgrade to Java 17
 * Change the tabs to a better version so it looks a bit snazzier - on server for evaluation together with a new theme
 * Add some example asteroids (similar to moons)
 * Create multiple stars system

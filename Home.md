@@ -13,7 +13,9 @@ I infrequently upload new versions to here: [AWS based page](http://star.schedim
 Here is the notes about what's happening (warning: can be outdated). 
 
 Right now I tries to decide upon a design of the layout, and I'm a 
-complete klutz at such things so be prepared for weird looks for a while. I leaning towards LCAR right now, but not sure if it is right.
+complete klutz at such things so be prepared for weird looks for a while. I leaning towards LCARS right now, but not sure if it is right.
+
+After staring at the UI for a while and done some reading and thinking, I think, while looking cool, it ties the app to much to the Star Trek franchise… and I want a more generic feel.
 
 ### Current Development goal
 The celestial stuff is mostly finished on the single star system level

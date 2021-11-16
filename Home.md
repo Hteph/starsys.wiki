@@ -25,6 +25,7 @@ Create Biosphere, this part will see a lot of changes, but it is a huge undertak
 * Random name generator has (again) switched to default naming instead of Roman sounding names <- Comes and goes - only happens on server ... I have to rewrite that section anyway when I upgrade to Java 17
 * Magnetic fields for Jovians do not add their magnetic field to their moons
 * Sometimes tidelocked planets gets strange rotation periods and the temperature details 
+* Magnetic field is doubled on Jovians
 
 ### Todo (2021-10-21) (in no particular order)
 * Upgrade to Java 17

@@ -23,13 +23,11 @@ Create Biosphere, this part will see a lot of changes, but it is a huge undertak
 
 ### Known bugs
 * Magnetic fields for Jovians do not add their magnetic field to their moons
-* Presentation of tidelocked planets rotation periods
-* Magnetic field is doubled on Jovians (frontend)
+* Presentation of tidelocked planets rotation periods.
 
-### Todo (2021-10-21) (in no particular order)
-* Upgrade to Java 17
-* Change the tabs to a better version so it looks a bit snazzier - on server for evaluation together with a new theme
+### Todo (2021-11-25) (in no particular order)
 * Add some example asteroids (similar to moons)
 * Create multiple stars system
-* Better handling of response to different screen sizes
+* Better handling of response to different screen sizes (continuous fight)
 * Surface temp table for tidelocked planets
+.more work on the fac t presentation

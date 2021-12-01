@@ -12,10 +12,11 @@ I infrequently upload new versions to here: [AWS based page](http://star.schedim
 ## Development log
 Here is the notes about what's happening (warning: can be outdated). 
 
-Right now I tries to decide upon a design of the layout, and I'm a 
-complete klutz at such things so be prepared for weird looks for a while. I leaning towards LCARS right now, but not sure if it is right.
+New UI that actually are presenting things in an orded way finished, and you can now save the generated system with a click of a button (that was a hairy one).
 
-After staring at the UI for a while and done some reading and thinking, I think, while looking cool, it ties the app to much to the Star Trek franchise… and I want a more generic feel.
+Sadly the fixes to the random name generator demanded Java 17, and after upgrading and rewriting that I discovered that AWS don't support Java 17 yet. I'm investigation if I should back down the generator or if AWS will support 17 anytime soon.
+
+Also I probably will change the color palette, because this one starts to grate on me.
 
 ### Current Development goal
 The celestial stuff is mostly finished on the single star system level
@@ -30,4 +31,4 @@ Create Biosphere, this part will see a lot of changes, but it is a huge undertak
 * Create multiple stars system
 * Better handling of response to different screen sizes (continuous fight)
 * Surface temp table for tidelocked planets
-.more work on the fac t presentation
+* more work on the fact presentation

@@ -31,4 +31,6 @@ Create Biosphere, this part will see a lot of changes, but it is a huge undertak
 * Create multiple stars system
 * Better handling of response to different screen sizes (continuous fight)
 * Surface temp table for tidelocked planets
-* more work on the fact presentation
+* More work on the fact presentation
+* Change colour schema for the homepage
+* Temperture: i'm not entirely in love with the current model, it is lacking in regading modrating factors and ground-air dynamics. 

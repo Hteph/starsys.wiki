@@ -7,7 +7,7 @@ The goal is to produce a web page that produces a complete (fictional) star's ce
 
 So it is mainly created for my own amusement and as a learning opportunity, so warning for strange behaviour, sometimes incomplete implementations and frequent changes.
 
-I infrequently upload new versions to here: [AWS based page](http://star.schedim.com/)(as for 12/12/2021 AWS refuses connection, complaints has been made)
+I infrequently upload new versions to here: [AWS based page](http://star.schedim.com/)(Currently down, AWS killed it and then life happended to me, as of 11/7-22 I'm working on it).
 
 ## Development log
 Here is the notes about what's happening (warning: can be outdated). 
@@ -19,18 +19,19 @@ Sadly the fixes to the random name generator demanded Java 17, and after upgradi
 Also I probably will change the color palette, I’m getting closer but are not satisfied yet.
 
 ### Current Development goal
-The celestial stuff is mostly finished on the single star system level
-Create Biosphere, this part will see a lot of changes, but it is a huge undertaking so it will take a while …
+* The celestial stuff is mostly finished on the single star system level
+* Create Biosphere, this part will see a lot of changes, but it is a huge undertaking so it will take a while …
+* Temperature: graphic presentation of Day/Night cycle
 
 ### Known bugs
 * Magnetic fields for Jovians do not add their magnetic field to their moons
-* Presentation of tidelocked planets rotation periods.
+* Presentation of tide-locked planets rotation periods.
 
 ### Todo (2021-11-25) (in no particular order)
 * Add some example asteroids (similar to moons)
 * Create multiple stars system
 * Better handling of response to different screen sizes (continuous fight)
-* Surface temp table for tidelocked planets
+* Surface temp table for tide-locked planets
 * More work on the fact presentation
 * Change colour schema for the homepage
-* Temperture: i'm not entirely in love with the current model, it is lacking in regading modrating factors and ground-air dynamics. 
+* Temperature: i'm not entirely in love with the current model, it is lacking in regarding moderating factors and ground-air dynamics. 

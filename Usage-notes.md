@@ -1,5 +1,7 @@
 There is three "modes" currently for the star system usage:
 
+[Currently AWS is blocking these adresses]
+
 The basic to: 
 http://star.schedim.com/system
 
